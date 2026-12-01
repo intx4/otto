@@ -6,7 +6,8 @@
     "test": "node --test",
     "check": "node scripts/check-extension.mjs",
     "icons": "scripts/make-icons.sh",
-    "e2e": "node scripts/e2e.mjs"
+    "e2e": "node scripts/e2e.mjs",
+    "package": "scripts/package.sh"
   },
   "devDependencies": {
     "puppeteer": "^25.19.0"

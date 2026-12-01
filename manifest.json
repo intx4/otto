@@ -4,6 +4,7 @@
   "short_name": "OttO",
   "version": "0.1.0",
   "description": "Groups the tabs in your window by topic with an LLM you choose, and suggests duplicate tabs to close.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwqeGqzMJIgnyj9jepUpQ7NYHv3sK24mGVDQ/65aU8c7Q1so43nPHIVMoWG3bhD2lC4TkZa2FmUyXOnPVw+vkQ+b820K/O4rt8nc8o+qLUyIywnbYFu8qXawZLjg4/7HQeBeKZxsged1nA6l34sj0mDOaLix1NijOdzzDqg+qeZPIsbpluE6OtnTsp/NRNGKDpfcY8DNGcAvRyGedlCsurLcPwayxM+OTSNOn+cNy3fyvRasSF6S9mcrmayMMxI+yDJ0PW0KoWsJwAt9oiRiN9ClfR7ZyNaIBIQZq/d7RoNWOw83acl6HG5YLFpfjjweWBufkVr5aTqnKjAlGySxqpwIDAQAB",
   "minimum_chrome_version": "116",
   "permissions": ["tabs", "tabGroups", "storage"],
   "host_permissions": ["https://api.anthropic.com/*", "https://api.openai.com/*"],

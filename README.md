@@ -20,14 +20,35 @@ OttO is a Chrome extension that sorts the tabs in your window into Chrome tab gr
 
 If something fails (no API key, an HTTP error, a reply that is not valid JSON), the popup shows the message and the badge shows a red `!`.
 
-## Install from source
+## Install
 
-OttO has no build step and no runtime dependencies.
+OttO is not on the Chrome Web Store. Load it as an unpacked extension, either from a release zip or from a clone. It has no build step and no runtime dependencies.
 
-1. Clone this repository.
+1. Get the files:
+   - **Release zip:** download `otto-<version>.zip` from [Releases](https://github.com/intx4/otto/releases) and unzip it into a folder you will keep.
+   - **Clone:** `git clone https://github.com/intx4/otto.git`.
 2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and select the repository folder (the one that contains `manifest.json`).
+3. Click **Load unpacked** and select the folder that contains `manifest.json`.
 4. Pin OttO from the extensions menu so the toolbar icon is visible.
+
+The manifest carries a fixed public `key`, so OttO always has the ID `mnhlpbkoogckmpobeodmeflekjekjkjk`, whatever folder it is loaded from. Your settings survive moving or replacing the folder.
+
+### Update
+
+Unpacked extensions do not update automatically.
+
+- **Release zip:** unzip the new release over the old folder, then click the reload icon on OttO's card in `chrome://extensions`.
+- **Clone:** run `git pull`, then click the reload icon.
+
+### Publish a release
+
+Bump `version` in `manifest.json`, commit, then push a matching tag:
+
+```sh
+git tag v0.2.0 && git push origin v0.2.0
+```
+
+The `Release` workflow runs the unit tests, builds the zip with `scripts/package.sh` and attaches it to a GitHub release. Run `npm run package` to build the same zip locally in `dist/`.
 
 ## Configure a provider
 
